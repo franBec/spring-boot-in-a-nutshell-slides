@@ -17,16 +17,6 @@ mdc: true
 **Franco Exequiel Becvort** · Developer at Devsu
 
 ---
-transition: fade-out
----
-
-# Agenda
-
-<div class="text-sm">
-<Toc minDepth="1" maxDepth="2"></Toc>
-</div>
-
----
 layout: default
 class: text-left
 ---
