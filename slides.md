@@ -266,7 +266,7 @@ class: text-left
 </div>
 
 <div class="mt-4 space-y-2 opacity-80">
-  <p>In 1995, <strong>Netscape</strong> licensed Java and shipped it in Navigator 2.0 , the major web browser at the time.</p>
+  <p>In 1995, <strong>Netscape</strong> licensed Java and shipped it in Navigator 2.0, the major web browser at the time.</p>
   <p>Eventually, Internet Explorer would too — but with a crippled version that would lead to lawsuits.</p>
 </div>
 
@@ -283,7 +283,7 @@ class: text-left
 <div class="mt-4 space-y-2 opacity-80">
   <p>IBM saw Java on Netscape and thought: <em>"what if this ran on the server instead?"</em></p>
   <p>Java was their strategic weapon against Microsoft's Windows + Office + IIS + SQL Server stack, which was eating the enterprise alive.</p>
-  <p>IBM could keep selling AIX servers, DB2, and consulting services — all bundled around a cross-platform Java ecosystem that didn't need Windows.</p>
+  <p>IBM could keep selling AIX servers, DB2, and consulting services, all bundled around a cross-platform Java ecosystem that didn't need Windows.</p>
 </div>
 
 ---
@@ -331,7 +331,7 @@ layout: default
 class: text-center
 ---
 
-# The Spring Framework
+# The Spring framework
 
 <div class="flex justify-center my-2">
   <img src="./images/8-80775_spring-logo-png-transparent-spring-java-1754062031.jpg" class="h-80 object-contain" alt="Spring logo"/>
@@ -357,7 +357,7 @@ layout: default
 class: text-center
 ---
 
-# Introducing Spring Boot
+# Spring Boot
 
 <div class="flex justify-center my-4">
   <img src="./images/philwebb.png" class="h-80 object-contain rounded" alt="Phil Webb"/>
@@ -464,7 +464,7 @@ layout: default
 class: text-center
 ---
 
-# Microservices and Monolithic Apps
+# Microservices and monolithic apps
 
 <img src="/images/microservices-and-monolithic-architectures-3603248048.jpg" class="mx-auto max-h-100" />
 
@@ -500,7 +500,7 @@ layout: default
 class: text-center
 ---
 
-# Trivial Static Sites
+# Trivial static sites
 
 <img src="/images/1758125060-1757916495-how-a-static-website-works-135162948.webp" class="mx-auto max-h-100" />
 
@@ -518,7 +518,7 @@ layout: default
 class: text-center
 ---
 
-# Non JVM Teams and ecosystems
+# Non-JVM teams and ecosystems
 
 <img src="/images/nodejs-ecosystem.jpg" class="mx-auto max-h-100" />
 
@@ -643,7 +643,7 @@ layout: default
 class: text-center
 ---
 
-# The Spring Petclinic Community
+# The Spring Petclinic community
 
 https://github.com/spring-petclinic/
 
@@ -705,7 +705,7 @@ layout: default
 class: text-center
 ---
 
-# Spring Library Example
+# Spring library example
 
 lorem ipsum
 
@@ -714,7 +714,7 @@ layout: default
 class: text-center
 ---
 
-# Spring Library Example
+# Spring library example
 
 lorem ipsum
 
@@ -723,7 +723,7 @@ layout: default
 class: text-center
 ---
 
-# Spring Library Example
+# Spring library example
 
 lorem ipsum
 
@@ -752,10 +752,10 @@ class: text-left
 <div class="text-xl leading-relaxed">
 
 - Handles many users at once without breaking a sweat
-- Each request is cheap — it doesn't hog server resources
-- Edit your code, refresh the browser — it just works
-- Made for Scala: embraces its concise, expressive style
-- No hidden magic — you can trace what your code does
+- Each request is cheap. Doesn't hog server resources
+- Edit your code, refresh the browser, it just works
+- Made for Scala: concise, expressive style
+- No hidden magic: you can trace what your code does
 - Scale it sideways: just spin up more copies
 
 </div>
@@ -796,7 +796,7 @@ class FilmController @Inject()(svc: FilmService, cc: ControllerComponents)
 }
 ````
 
-Everything returns `Future` — non-blocking by default, no `@Async` needed.
+Everything returns `Future`. Non-blocking by default. No `@Async` needed.
 
 </div>
 
@@ -816,10 +816,9 @@ class: text-left
 <div class="text-xl leading-relaxed">
 
 - Feels natural if you already write Kotlin
-- Ships tiny — your app stays lean and starts fast
+- Ships tiny. Your app stays lean and starts fast
 - Handles thousands of tasks without thousands of threads
-- Great fit for breaking big apps into small services
-- Pick and choose features — no bloat you don't use
+- Pick and choose features: no bloat you don't use
 - Self-contained: runs without installing a web server
 
 </div>
@@ -859,7 +858,7 @@ fun Application.module() {
 }
 ````
 
-No annotations, no DI container — just `suspend` functions and manual wiring.
+No annotations, no DI magic. Just `suspend` functions and you wiring things yourself.
 
 </div>
 
@@ -879,8 +878,8 @@ class: text-left
 <div class="text-xl leading-relaxed">
 
 - Catches wiring mistakes when you compile, not at runtime
-- Starts in milliseconds — perfect for short-lived tasks
-- Uses very little RAM — cheaper to run at scale
+- Starts in milliseconds, perfect for short-lived tasks
+- Uses very little RAM, cheaper to run at scale
 - Ready for the cloud out of the box
 - Write blocking or non-blocking code, your choice
 - Deploy as a standalone function, no server needed
@@ -921,7 +920,7 @@ public class FilmController {
 }
 ````
 
-Looks like Spring Boot, but DI happens at compile time — zero reflection at runtime.
+Looks like Spring Boot, but DI happens at compile time. Zero reflection at runtime.
 
 </div>
 
@@ -941,10 +940,9 @@ class: text-left
 <div class="text-xl leading-relaxed">
 
 - Designed to run inside Docker and Kubernetes from day one
-- Change code, see results instantly — no full rebuild
+- Change code, see results instantly. No full rebuild
 - Use traditional or reactive style, same framework
-- Boots almost instantly — ideal for auto-scaling
-- Uses open standards, no vendor lock-in
+- Boots almost instantly, ideal for auto-scaling
 - Deep Kubernetes integration for cloud deployments
 
 </div>
@@ -976,7 +974,7 @@ public class FilmResource {
 }
 ````
 
-Panache makes the repo layer disappear — active record pattern straight on the entity.
+Panache active record makes the repository layer disappear entirely.
 
 </div>
 
@@ -996,10 +994,9 @@ class: text-left
 <div class="text-xl leading-relaxed">
 
 - Write in your favorite language: Java, Kotlin, JS, and more
-- Never sits idle waiting — everything runs as events
-- Tiny core library — the whole thing fits on a floppy disk
-- What you see is what runs — no hidden generated code
-- Small independent units that talk to each other
+- Never sits idle. Everything runs as events
+- Tiny core library: the whole thing fits on a floppy disk
+- What you see is what runs. No hidden generated code
 - Built-in message bus for communication between services
 
 </div>
@@ -1059,6 +1056,6 @@ public class MainVerticle extends AbstractVerticle {
 }
 ````
 
-No annotations, no proxy magic — every object is `new`'d by you. Explicit wiring.
+You `new` every object yourself. No annotations, no proxies. Just explicit wiring.
 
 </div>
