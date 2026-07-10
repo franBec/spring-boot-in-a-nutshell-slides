@@ -457,6 +457,34 @@ layout: default
 class: text-center
 ---
 
+# What is **Spring Boot**? (again)
+
+<div class="text-xl mt-4 leading-relaxed opacity-90 max-w-3xl mx-auto">
+  Spring Boot is a convention-over-configuration extension for the Spring Java platform intended to help minimize configuration concerns while creating Spring-based applications
+  <div class="text-sm opacity-50 mt-2">source: still Wikipedia — it just makes sense now</div>
+</div>
+
+<div class="flex flex-col gap-4 mt-8 max-w-3xl mx-auto text-left">
+
+<v-clicks>
+
+<div class="text-lg"><span class="accent font-bold">"convention over configuration"</span> — sensible defaults instead of XML hell</div>
+
+<div class="text-lg"><span class="accent font-bold">"extension for the Spring Java platform"</span> — it <em>is</em> Spring, the framework born from that 2002 book, just with batteries included</div>
+
+<div class="text-lg"><span class="accent font-bold">"minimize configuration concerns"</span> — starters and auto-configuration write the wiring so you don't</div>
+
+<div class="text-lg"><span class="accent font-bold">"creating Spring-based applications"</span> — you start at the business logic, not at the plumbing</div>
+
+</v-clicks>
+
+</div>
+
+---
+layout: default
+class: text-center
+---
+
 # What Spring Boot is **good at**
 
 <div class="text-xl opacity-70">
@@ -535,58 +563,79 @@ layout: default
 class: text-center
 ---
 
-<div class="text-7xl font-bold">
-  How to do <span class="accent">Spring Boot</span> development in the big 2026?
+# How to do **Spring Boot** development in the big 2026?
+
+<div class="flex flex-col gap-10 mt-16 max-w-md mx-auto text-left">
+
+<v-clicks>
+
+<div>
+  <div class="flex items-center gap-6">
+    <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">01</div>
+    <div class="text-4xl font-bold">Use an initializer</div>
+  </div>
+  <div class="flex flex-col gap-2 mt-4 ml-19 text-xl">
+    <a href="https://start.spring.io/" target="_blank" rel="noopener">spring initializr</a>
+    <a href="https://bootify.io/" target="_blank" rel="noopener">Bootify</a>
+    <a href="https://start.jhipster.tech/generate-application" target="_blank" rel="noopener">JHipster</a>
+  </div>
+</div>
+
+<div class="flex items-center gap-6">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">02</div>
+  <div class="text-4xl font-bold">Have fun</div>
+</div>
+
+</v-clicks>
+
 </div>
 
 ---
 layout: default
-class: text-center
+class: text-left
 ---
 
-# Use an initializer: **spring initializr**
+# Must-have **dependencies** for your new project
 
-https://start.spring.io/
+<table class="brand-table mt-6">
+  <thead>
+    <tr>
+      <th>Dependency</th>
+      <th>Category</th>
+      <th>Why you need it</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Lombok <span class="opacity-50">(Java projects only)</span></td>
+      <td>Developer tools</td>
+      <td>Reduces repetitive code — getters, setters and builders become simple annotations</td>
+    </tr>
+    <tr>
+      <td>Spring Boot Actuator</td>
+      <td>Ops / monitoring</td>
+      <td>Health checks, metrics and management endpoints for your app, for free</td>
+    </tr>
+    <tr>
+      <td>Spring Boot DevTools</td>
+      <td>Developer tools</td>
+      <td>Speeds up development — auto-restarts, LiveReload, debug-friendly config</td>
+    </tr>
+    <tr>
+      <td>Spring Configuration Processor</td>
+      <td>Developer tools</td>
+      <td>Code completion for your custom application.properties / yml settings</td>
+    </tr>
+    <tr>
+      <td>Spring Web</td>
+      <td>Web</td>
+      <td>Build REST APIs with Spring MVC + the embedded Tomcat server</td>
+    </tr>
+  </tbody>
+</table>
 
-<div class="flex justify-center my-4">
-  <img src="./images/start-spring-io-2026-06-22-21_44_16.png" class="h-96 object-contain" alt="Spring Initializr screenshot"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# Use an initializer: **Bootify**
-
-https://bootify.io/
-
-<div class="flex justify-center my-4">
-  <img src="./images/screencapture-bootify-io-app-SVC3JLB8S7SQ-2026-07-07-15_43_48.png" class="h-96 object-contain" alt="Bootify screenshot"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# Use an initializer: **JHipster**
-
-https://start.jhipster.tech/generate-application
-
-<div class="flex justify-center my-4">
-  <img src="./images/screencapture-start-jhipster-tech-generate-application-2026-07-07-15_45_41.png" class="h-96 object-contain" alt="JHipster screenshot"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# Have **fun**
-
-<div class="flex justify-center my-4">
-  <img src="./images/hacker-typing-1371677790.gif" class="h-96 object-contain" alt="Hacker typing"/>
+<div class="text-sm opacity-60 mt-6">
+  Honorable mentions: <strong>Spring Boot OpenTelemetry</strong> — traces and metrics out of your app with zero code, and <strong>Spring Modulith</strong> — structure for monoliths that want to stay sane
 </div>
 
 ---
@@ -696,44 +745,6 @@ class: text-center
   <img src="./images/leo-messi-luis-suarez-andres-iniesta-and-neymar-jr-celebration-during-the-match-between-fc-1834031270.jpg" class="h-90 object-contain" alt="Messi Suarez Iniesta Neymar celebration"/>
 </div>
 Jorge, Anderson, Javier, wherever you are, I miss you bros, wish you well :)
-
----
-layout: default
-class: text-center
----
-
-# We went out to the street (Teams) and asked our Devsu developers for their favourite **Spring library**
-
-<div class="flex justify-center my-4">
-  <img src="./images/bodoque.gif" class="h-80 object-contain" alt="bodoque"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# **Spring library** example
-
-lorem ipsum
-
----
-layout: default
-class: text-center
----
-
-# **Spring library** example
-
-lorem ipsum
-
----
-layout: default
-class: text-center
----
-
-# **Spring library** example
-
-lorem ipsum
 
 ---
 layout: default
