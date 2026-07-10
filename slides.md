@@ -3,6 +3,10 @@
 # Dark bg: #05080C  |  Text: #FEFEFE  |  Accent: #00F86C  |  Muted: #E7E8E8
 theme: default
 background: false
+colorSchema: dark
+fonts:
+  sans: Manrope
+  weights: '400,500,700,800'
 class: text-center
 highlighter: shiki
 drawings:
@@ -12,7 +16,7 @@ title: Spring Boot in a Nutshell
 mdc: true
 ---
 
-# Spring Boot in a Nutshell
+# **Spring Boot** in a Nutshell
 
 **Franco Exequiel Becvort** · Developer at Devsu
 
@@ -21,7 +25,7 @@ layout: default
 class: text-left
 ---
 
-# Meet Franco
+# Meet **Franco**
 
 <div class="flex items-center gap-8">
   <img src="./images/profile.png" class="h-60 w-60 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Franco Exequiel Becvort"/>
@@ -37,7 +41,7 @@ layout: default
 class: text-left
 ---
 
-# Meet Álvaro
+# Meet **Álvaro**
 
 <div class="flex items-center gap-8">
   <div class="h-60 w-60 rounded-full bg-gray-700 flex-shrink-0 flex items-center justify-center">
@@ -64,7 +68,7 @@ class: text-left
 - Man
 - I
 - Love
-- Java
+- <span class="accent">Java</span>
 
 </v-clicks>
 
@@ -108,7 +112,7 @@ layout: default
 class: text-center
 ---
 
-# What is Spring Boot?
+# What is **Spring Boot**?
 
 <v-click>
 
@@ -132,7 +136,7 @@ layout: default
 class: text-center
 ---
 
-# What is Spring Boot?
+# What is **Spring Boot**?
 
 <v-click>
 
@@ -152,7 +156,7 @@ layout: default
 class: text-center
 ---
 
-# Back in the 90s
+# Back in the **90s**
 
 <div class="flex justify-center my-4">
   <img src="./images/bojack.jpg" class="h-90 object-contain rounded" alt="Bojack"/>
@@ -167,7 +171,7 @@ layout: default
 class: text-center
 ---
 
-# Java was never meant to become an enterprise language
+# **Java** was never meant to become an enterprise language
 
 <div class="text-xl opacity-80 mb-4">
   It was a side project of Sun microsystems
@@ -206,7 +210,7 @@ layout: default
 class: text-left
 ---
 
-# Hmm this internet thing looks like is gonna become an interactive thing
+# Hmm this **internet** thing looks like is gonna become an interactive thing
 
 These dudes at Sun Microsystems in 1994
 
@@ -249,7 +253,7 @@ layout: default
 class: text-left
 ---
 
-# Java in the web browser
+# **Java** in the web browser
 
 <div class="flex justify-center mt-3">
   <img src="./images/netscape2-1756512391.png" class="h-90 object-contain" alt="Netscape"/>
@@ -260,11 +264,12 @@ class: text-left
   <p>Eventually, Internet Explorer would too — but with a crippled version that would lead to lawsuits.</p>
 </div>
 
+---
 layout: default
 class: text-left
 ---
 
-# IBM weaponized Java
+# IBM **weaponized** Java
 
 <div class="flex justify-center mt-3">
   <img src="./images/ibm_PNG19658-92875673.png" class="h-60 object-contain" alt="IBM logo"/>
@@ -287,7 +292,7 @@ layout: default
 class: text-left
 ---
 
-# The DX was so bad, a guy wrote a book about it
+# The DX was so bad, a guy wrote a **book** about it
 
 <div class="grid grid-cols-[auto_1fr] gap-6 mt-3 items-start">
 
@@ -309,7 +314,7 @@ layout: default
 class: text-left
 ---
 
-# You can make a framework out of this
+# You can make a **framework** out of this
 
 <div class="grid grid-cols-2 gap-6 mt-3 items-center">
   <img src="./images/Expert+One-on-One+J2EE+Design+and+Development-3581247975.jpg" class="h-80 object-contain rounded" alt="Expert One-on-One J2EE book"/>
@@ -321,7 +326,7 @@ layout: default
 class: text-center
 ---
 
-# The Spring framework
+# The **Spring** framework
 
 <div class="flex justify-center my-2">
   <img src="./images/8-80775_spring-logo-png-transparent-spring-java-1754062031.jpg" class="h-80 object-contain" alt="Spring logo"/>
@@ -338,7 +343,7 @@ layout: default
 class: text-left
 ---
 
-# Spring was still a bit mid though
+# Spring was still a bit **mid** though
 
 <img src="./images/spring-limitations.jpg" class="h-80 object-contain rounded" alt="Spring limitations"/>
 
@@ -347,7 +352,7 @@ layout: default
 class: text-center
 ---
 
-# Spring Boot
+# **Spring Boot**
 
 <div class="flex justify-center my-4">
   <img src="./images/philwebb.png" class="h-80 object-contain rounded" alt="Phil Webb"/>
@@ -366,7 +371,7 @@ layout: default
 class: text-left
 ---
 
-# How to do Spring vs Spring Boot
+# How to do Spring vs **Spring Boot**
 
 <div class="grid grid-cols-2 gap-6 mt-3">
 
@@ -390,7 +395,7 @@ class: text-left
 </div>
 
 <div>
-<div class="text-2xl font-bold mb-3">Spring Boot</div>
+<div class="text-2xl font-bold mb-3 accent">Spring Boot</div>
 
 <div class="text-sm leading-relaxed">
 
@@ -409,7 +414,7 @@ layout: default
 class: text-center
 ---
 
-# What Spring Boot is good at
+# What Spring Boot is **good at**
 
 <img src="/images/hey-thats-pretty-good.gif" class="mx-auto max-h-80" />
 
@@ -418,7 +423,7 @@ layout: default
 class: text-center
 ---
 
-# REST APIs
+# **REST APIs**
 
 <img src="/images/rest-architecture.png" class="mx-auto max-h-100" />
 
@@ -427,7 +432,7 @@ layout: default
 class: text-center
 ---
 
-# Data processing
+# **Data processing**
 
 <img src="/images/real-time-vs-batch-processing-2040981542.webp" class="mx-auto max-h-100" />
 
@@ -436,7 +441,7 @@ layout: default
 class: text-center
 ---
 
-# Event driven architecture
+# **Event driven architecture**
 
 <img src="/images/Event-Driven-Architecture-3613889582.png" class="mx-auto max-h-100" />
 
@@ -445,7 +450,7 @@ layout: default
 class: text-center
 ---
 
-# Legacy integrations
+# **Legacy integrations**
 
 <img src="/images/integrating_legacy_systems-02-3145769725.png" class="mx-auto max-h-100" />
 
@@ -454,7 +459,7 @@ layout: default
 class: text-center
 ---
 
-# Microservices and monolithic apps
+# **Microservices and monolithic apps**
 
 <img src="/images/microservices-and-monolithic-architectures-3603248048.jpg" class="mx-auto max-h-100" />
 
@@ -463,7 +468,7 @@ layout: default
 class: text-center
 ---
 
-# Where Spring Boot is NOT the correct choice
+# Where Spring Boot is **NOT** the correct choice
 
 <img src="/images/not-because-you-can-meme.jpg" class="mx-auto max-h-80" />
 
@@ -472,7 +477,7 @@ layout: default
 class: text-center
 ---
 
-# Embedded and IoT systems
+# **Embedded and IoT systems**
 
 <img src="/images/IoT-diagram-v1.2-828x1024-3261060741.png" class="mx-auto max-h-100" />
 
@@ -481,7 +486,7 @@ layout: default
 class: text-center
 ---
 
-# Cold start sensitive serverless
+# **Cold start sensitive serverless**
 
 <img src="/images/cold-start-warm-start-3677628872.png" class="mx-auto max-h-100" />
 
@@ -490,7 +495,7 @@ layout: default
 class: text-center
 ---
 
-# Trivial static sites
+# **Trivial static sites**
 
 <img src="/images/1758125060-1757916495-how-a-static-website-works-135162948.webp" class="mx-auto max-h-100" />
 
@@ -499,7 +504,7 @@ layout: default
 class: text-center
 ---
 
-# Cron scripts
+# **Cron scripts**
 
 <img src="/images/Configure-Cron-Jobs-on-Linux-Easily-774462527.jpg" class="mx-auto max-h-100" />
 
@@ -508,7 +513,7 @@ layout: default
 class: text-center
 ---
 
-# Non-JVM teams and ecosystems
+# **Non-JVM teams and ecosystems**
 
 <img src="/images/nodejs-ecosystem.jpg" class="mx-auto max-h-100" />
 
@@ -518,7 +523,7 @@ class: text-center
 ---
 
 <div class="text-7xl font-bold">
-  How to do Spring Boot development in the big 2026?
+  How to do <span class="accent">Spring Boot</span> development in the big 2026?
 </div>
 
 ---
@@ -526,7 +531,7 @@ layout: default
 class: text-center
 ---
 
-# Use an initializer: spring initializr
+# Use an initializer: **spring initializr**
 
 https://start.spring.io/
 
@@ -539,7 +544,7 @@ layout: default
 class: text-center
 ---
 
-# Use an initializer: Bootify
+# Use an initializer: **Bootify**
 
 https://bootify.io/
 
@@ -552,7 +557,7 @@ layout: default
 class: text-center
 ---
 
-# Use an initializer: JHipster
+# Use an initializer: **JHipster**
 
 https://start.jhipster.tech/generate-application
 
@@ -565,7 +570,7 @@ layout: default
 class: text-center
 ---
 
-# Have fun
+# Have **fun**
 
 <div class="flex justify-center my-4">
   <img src="./images/hacker-typing-1371677790.gif" class="h-96 object-contain" alt="Hacker typing"/>
@@ -576,7 +581,7 @@ layout: default
 class: text-center
 ---
 
-# but Pollito, Spring Boot looks infinite, where do I start?
+# but Pollito, Spring Boot looks **infinite**, where do I start?
 
 <div class="flex justify-center my-4">
   <img src="./images/meme-7e85e1970f1b2ae65f0ecf478400730e.jpg" class="h-90 object-contain" alt="Meme"/>
@@ -587,7 +592,7 @@ layout: default
 class: text-center
 ---
 
-# Don't try to understand everything
+# Don't try to understand **everything**
 
 <div class="flex justify-center my-4">
   <img src="./images/spring boot modules.png" class="h-96 object-contain" alt="Spring Boot modules"/>
@@ -598,7 +603,7 @@ layout: default
 class: text-center
 ---
 
-# Start small
+# Start **small**
 
 <div class="flex justify-center my-4">
   <img src="./images/understanding-a-simple-spring-boot-app-sequence-diagram.png" class="h-96 object-contain" alt="Sequence diagram"/>
@@ -609,7 +614,7 @@ layout: default
 class: text-center
 ---
 
-# Get confused, make questions
+# Get confused, make **questions**
 
 Why the main class is empty? What is a "NoSuchBeanException"? What is a bean? Why so many annotations? Why everything is an interface or an implementation or a record? Why I dont see any new SomeObject()? I was taught in Java everything is an object...
 
@@ -622,7 +627,7 @@ layout: default
 class: text-center
 ---
 
-# Search for learning resources
+# Search for **learning resources**
 
 <div class="flex justify-center my-4">
   <img src="./images/gem-alert-gem-3645702694.gif" class="h-110 object-contain" alt="gem alert"/>
@@ -633,7 +638,7 @@ layout: default
 class: text-center
 ---
 
-# The Spring Petclinic community
+# The **Spring Petclinic** community
 
 https://github.com/spring-petclinic/
 
@@ -646,7 +651,7 @@ layout: default
 class: text-center
 ---
 
-# This guy youtube channel
+# This guy **youtube channel**
 
 https://www.youtube.com/@amigoscode
 
@@ -659,7 +664,7 @@ layout: default
 class: text-center
 ---
 
-# (me, cough cough) I also have an opinionated guideline about Spring Boot basics
+# (me, cough cough) I also have an **opinionated guideline** about Spring Boot basics
 
 https://springboot.pollito.tech/
 
@@ -672,7 +677,7 @@ layout: default
 class: text-center
 ---
 
-# (Optional but recommended) Be surrounded by talent
+# (Optional but recommended) Be surrounded by **talent**
 
 <div class="flex justify-center my-4">
   <img src="./images/leo-messi-luis-suarez-andres-iniesta-and-neymar-jr-celebration-during-the-match-between-fc-1834031270.jpg" class="h-90 object-contain" alt="Messi Suarez Iniesta Neymar celebration"/>
@@ -684,7 +689,7 @@ layout: default
 class: text-center
 ---
 
-# We went out to the street (Teams) and asked our Devsu developers for their favourite Spring library
+# We went out to the street (Teams) and asked our Devsu developers for their favourite **Spring library**
 
 <div class="flex justify-center my-4">
   <img src="./images/bodoque.gif" class="h-80 object-contain" alt="bodoque"/>
@@ -695,7 +700,7 @@ layout: default
 class: text-center
 ---
 
-# Spring library example
+# **Spring library** example
 
 lorem ipsum
 
@@ -704,7 +709,7 @@ layout: default
 class: text-center
 ---
 
-# Spring library example
+# **Spring library** example
 
 lorem ipsum
 
@@ -713,7 +718,7 @@ layout: default
 class: text-center
 ---
 
-# Spring library example
+# **Spring library** example
 
 lorem ipsum
 
@@ -722,7 +727,7 @@ layout: default
 class: text-center
 ---
 
-# Spring Boot-like alternatives
+# Spring Boot-like **alternatives**
 
 <img src="/images/spider-man-pointing-meme.jpg" class="mx-auto" style="max-height: 70vh;" alt="Spider-Man pointing meme" />
 
@@ -731,7 +736,7 @@ layout: default
 class: text-left
 ---
 
-# Play Framework
+# **Play** Framework
 
 <div class="grid grid-cols-2 gap-6 mt-3 items-center">
 
@@ -795,7 +800,7 @@ layout: default
 class: text-left
 ---
 
-# Ktor
+# **Ktor**
 
 <div class="grid grid-cols-2 gap-6 mt-3 items-center">
 
@@ -857,7 +862,7 @@ layout: default
 class: text-left
 ---
 
-# Micronaut
+# **Micronaut**
 
 <div class="grid grid-cols-2 gap-6 mt-3 items-center">
 
@@ -919,7 +924,7 @@ layout: default
 class: text-left
 ---
 
-# Quarkus
+# **Quarkus**
 
 <div class="grid grid-cols-2 gap-6 mt-3 items-center">
 
@@ -973,7 +978,7 @@ layout: default
 class: text-left
 ---
 
-# Eclipse Vert.x
+# Eclipse **Vert.x**
 
 <div class="grid grid-cols-2 gap-6 mt-3 items-center">
 

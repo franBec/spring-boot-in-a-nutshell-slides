@@ -1,0 +1,57 @@
+/* Devsu brand styling, applied to every slide. */
+:root {
+  --devsu-bg: #05080C;
+  --devsu-text: #FEFEFE;
+  --devsu-accent: #00F86C;
+  --devsu-muted: #E7E8E8;
+}
+
+.slidev-layout {
+  background: var(--devsu-bg);
+  color: var(--devsu-text);
+  font-weight: 500; /* template body text is Manrope Medium */
+}
+
+.slidev-layout h1,
+.slidev-layout h2,
+.slidev-layout h3 {
+  color: var(--devsu-text);
+  font-weight: 700;
+}
+
+/* Template title style: key word in green — write `# Meet **Franco**` */
+.slidev-layout h1 strong,
+.slidev-layout h2 strong,
+.slidev-layout h3 strong {
+  color: var(--devsu-accent);
+  font-weight: inherit;
+}
+
+.slidev-layout a {
+  color: var(--devsu-accent);
+  border-bottom: 1px solid transparent;
+}
+
+.slidev-layout a:hover {
+  border-bottom-color: var(--devsu-accent);
+}
+
+.slidev-layout code:not(pre code) {
+  color: var(--devsu-accent);
+}
+
+.slidev-layout ul > li::marker,
+.slidev-layout ol > li::marker {
+  color: var(--devsu-accent);
+}
+
+.slidev-layout ::selection {
+  background: var(--devsu-accent);
+  color: var(--devsu-bg);
+}
+
+/* Utility for the template's "first word in green" title style:
+   # <span class="accent">Title</span> or theme */
+.accent {
+  color: var(--devsu-accent);
+}
