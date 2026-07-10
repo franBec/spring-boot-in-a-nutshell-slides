@@ -289,6 +289,7 @@ class: text-left
 ---
 layout: default
 class: text-left
+clicks: 1
 ---
 
 # The DX was so bad, a guy wrote a **book** about it
@@ -299,25 +300,17 @@ class: text-left
   <img src="./images/Expert+One-on-One+J2EE+Design+and+Development-3581247975.jpg" class="h-96 object-contain rounded" alt="Expert One-on-One J2EE book"/>
 </div>
 
-<div>
+<div v-if="$slidev.nav.clicks < 1">
 
 "I wrote this book for architects and developers who have grown increasingly frustrated with traditional approaches to J2EE design, especially EJB. It shows what you can do right now to implement cleaner, more productive alternatives to EJB and move to the next era of web applications"
 
 ~ Rod Johnson, 2002
 </div>
 
+<div v-else class="h-96 flex items-center justify-center">
+  <img src="./images/you could make a religion out of this meme.png" class="h-80 object-contain" alt="you could make a religion out of this meme"/>
 </div>
 
----
-layout: default
-class: text-left
----
-
-# You can make a **framework** out of this
-
-<div class="grid grid-cols-2 gap-6 mt-3 items-center">
-  <img src="./images/Expert+One-on-One+J2EE+Design+and+Development-3581247975.jpg" class="h-80 object-contain rounded" alt="Expert One-on-One J2EE book"/>
-  <img src="./images/you could make a religion out of this meme.png" class="h-80 object-contain" alt="you could make a religion out of this meme"/>
 </div>
 
 ---
@@ -740,9 +733,9 @@ layout: default
 class: text-left
 ---
 
-# Spring Boot-like **alternatives**
+<div class="h-full w-full flex items-center">
 
-<table class="brand-table mt-6">
+<table class="brand-table">
   <thead>
     <tr>
       <th></th>
@@ -771,6 +764,12 @@ class: text-left
       <td>Featherweight — coroutines handle thousands of tasks without thousands of threads</td>
     </tr>
     <tr>
+      <td><img src="/images/grails-logo.svg" alt="Grails"/></td>
+      <td>Groovy</td>
+      <td>Tomcat (it's Spring Boot underneath)</td>
+      <td>Rails-style rapid development — convention over configuration cranked to the max, GORM for data</td>
+    </tr>
+    <tr>
       <td><img src="/images/micronaut.png" alt="Micronaut"/></td>
       <td>Java, Kotlin, Groovy</td>
       <td>Netty</td>
@@ -790,6 +789,8 @@ class: text-left
     </tr>
   </tbody>
 </table>
+
+</div>
 
 ---
 layout: default
