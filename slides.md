@@ -32,24 +32,9 @@ class: text-left
 <div class="flex items-center gap-8">
   <img src="./images/profile.png" class="h-60 w-60 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Franco Exequiel Becvort"/>
   <div class="text-2xl space-y-4">
-    <div>Does a little bit of everything at the AI Innovation hub</div>
+    <div>Does a little bit of everything at the AI Innovation Hub</div>
     <div>Aura farming certifications</div>
     <div>On my personal PC, I use NixOS btw ❄️</div>
-  </div>
-</div>
-
----
-layout: default
-class: text-left
----
-
-# Meet **Álvaro**
-
-<div class="flex items-center gap-8">
-  <img src="./images/alvaro.png" class="h-60 w-60 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Álvaro"/>
-  <div class="text-2xl space-y-4">
-    <div>Devsu Chief Technology Officer</div>
-    <div>Has a Java tattoo</div>
   </div>
 </div>
 
@@ -97,7 +82,7 @@ class: text-center
   This Devsu lab should've been named "Pollito love letter to Java Spring Boot"
 </div>
 
-- If you're considering learning Java Spring Boot, hope this presentation motivates you — drop any questions you may have in the chat
+- If you're considering learning Spring Boot, I hope this presentation motivates you — drop any questions you may have in the chat
 - If you already know Java, feel free to nerd along, correct me in the chat, and we can have a conversation at the end
 
 <div class="text-4xl font-bold mt-4 text-[#00F86C]">
@@ -140,7 +125,7 @@ class: text-center
 <v-click>
 
 <div class="text-2xl mt-12 leading-relaxed">
-  Is (one of) the correct way to do Java enterprise applications
+  It's (one of) the right ways to build enterprise Java applications
   <div class="text-sm opacity-50 mt-2">source: me, Pollito</div>
 </div>
 
@@ -173,7 +158,7 @@ class: text-center
 # **Java** was never meant to become an enterprise language
 
 <div class="text-xl opacity-80 mb-4">
-  It was a side project of Sun microsystems
+  It was a side project of Sun Microsystems
 </div>
 <div class="text-sm opacity-50">
   A company so successful in the early 90s that it could afford to let researchers do weird side projects
@@ -191,7 +176,7 @@ class: text-center
 </v-click>
 <v-click>
 <div class="text-sm opacity-50">
-  and no one cared about it
+  And no one cared about it
 </div>
 </v-click>
 
@@ -209,7 +194,7 @@ layout: default
 class: text-left
 ---
 
-# Hmm this **internet** thing looks like is gonna become an interactive thing
+# Hmm... this **internet** thing looks like it's gonna become an interactive thing
 
 These dudes at Sun Microsystems in 1994
 
@@ -237,12 +222,12 @@ These dudes at Sun Microsystems in 1994
 
 <div class="flex flex-col items-center">
   <img src="./images/images-not-found-4012228725.png" class="h-24 object-contain rounded" alt="Wayne Rosing"/>
-  <p class="text-xs opacity-50 mt-1 text-center">Wayne Rosing — VP of Engineering, Google</p>
+  <p class="text-xs opacity-50 mt-1 text-center">Wayne Rosing - Head of Sun Microsystems Laboratories (later VP of Engineering at Google)</p>
 </div>
 
 <div class="flex flex-col items-center">
   <img src="./images/Eric_Schmidt_at_the_37th_G8_Summit_in_Deauville_037_(cropped).jpg" class="h-24 object-contain rounded" alt="Eric Schmidt"/>
-  <p class="text-xs opacity-50 mt-1 text-center">Eric Schmidt — CEO of Google</p>
+  <p class="text-xs opacity-50 mt-1 text-center">Eric Schmidt - Chief Technology Officer at Sun Microsystems (later CEO of Google)</p>
 </div>
 
 </div>
@@ -311,6 +296,97 @@ clicks: 1
   <img src="./images/you could make a religion out of this meme.png" class="h-80 object-contain" alt="you could make a religion out of this meme"/>
 </div>
 
+</div>
+
+---
+layout: default
+class: text-center
+---
+
+<div class="text-xl h-full flex flex-col justify-center items-center gap-8">
+  <span>A very brief history of the <span class="font-bold text-[#00F86C]">Java</span> ecosystem...</span>
+  <img v-click src="./images/alvaro.jpg" class="h-40 w-40 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Alvaro Lopez"/>
+</div>
+
+---
+layout: default
+class: text-center
+---
+
+<div class="flex justify-center my-4">
+  <img src="./images/evolution.png" class="h-110 object-contain rounded" alt="Evolution"/>
+</div>
+
+---
+layout: default
+class: text-left
+---
+
+# From Application Servers to Cloud-Native Applications
+
+<div class="text-xl opacity-80 mb-4 text-center">
+  <span class="font-bold text-[#00F86C]">Write once, run everywhere.</span>  
+</div>
+
+<table class="brand-table mt-6">
+  <thead>
+    <tr>
+      <th>Era</th>
+      <th>Industry Trend</th>
+      <th>Dominant Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2000-2005</td>
+      <td>Enterprise Application Servers</td>
+      <td>Servlets, JSP, EJB, Struts, JSF, Spring</td>
+    </tr>
+    <tr>
+      <td>2005-2010</td>
+      <td>Lightweight Frameworks</td>
+      <td>Spring MVC, Hibernate, Struts 2, Tapestry, Wicket, JBoss Seam</td>
+    </tr>
+    <tr>
+      <td>2010-2015</td>
+      <td>Developer Productivity</td>
+      <td>Play, Grails, Dropwizard, Vaadin</td>
+    </tr>
+    <tr>
+      <td>2015-2020</td>
+      <td>Microservices</td>
+      <td>Spring Boot, Vert.x, Micronaut, Javalin</td>
+    </tr>
+    <tr>
+      <td>2020-Today</td>
+      <td>Cloud-Native & Serverless</td>
+      <td>Spring Boot, Quarkus, Micronaut, Vert.x</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+layout: default
+class: text-center
+---
+
+<div class="flex justify-center my-4">
+  <img src="./images/war_vs_jar.png" class="h-110 object-contain rounded" alt="Application Server vs Embedded Web Server"/>
+</div>
+
+---
+layout: default
+class: text-center
+---
+
+# Cloud ready
+
+<div class="text-xl opacity-80 mb-4">
+  Applications include their own runtime and are deployed as self-contained units.
+</div>
+
+<div class="flex justify-center my-4">
+  <img src="./images/cloud_ready.png" class="h-90 object-contain rounded" alt="Cloud ready"/>
 </div>
 
 ---
@@ -499,7 +575,7 @@ class: text-center
 </div>
 
 <div>
-  <div class="text-3xl font-bold"><span class="text-[#00F86C]">✓</span> Event driven architecture</div>
+  <div class="text-3xl font-bold"><span class="text-[#00F86C]">✓</span> Event-driven architecture</div>
   <div class="text-sm opacity-60 mt-1">Kafka, RabbitMQ and friends are first-class citizens</div>
 </div>
 
@@ -533,7 +609,7 @@ class: text-center
 </div>
 
 <div>
-  <div class="text-3xl font-bold"><span class="opacity-50">✗</span> Cold start sensitive serverless</div>
+  <div class="text-3xl font-bold"><span class="opacity-50">✗</span> Cold-start sensitive serverless workloads</div>
   <div class="text-sm opacity-60 mt-1">seconds of JVM startup when a function should answer in milliseconds</div>
 </div>
 
@@ -556,7 +632,7 @@ layout: default
 class: text-center
 ---
 
-# How to do **Spring Boot** development in the big 2026?
+# How to build **Spring Boot** applications in 2026?
 
 <div class="flex flex-col gap-10 mt-16 max-w-md mx-auto text-left">
 
@@ -568,7 +644,7 @@ class: text-center
     <div class="text-4xl font-bold">Use an initializer</div>
   </div>
   <div class="flex flex-col gap-2 mt-4 ml-19 text-xl">
-    <a href="https://start.spring.io/" target="_blank" rel="noopener">spring initializr</a>
+    <a href="https://start.spring.io/" target="_blank" rel="noopener">Spring Initializr</a>
     <a href="https://bootify.io/" target="_blank" rel="noopener">Bootify</a>
     <a href="https://start.jhipster.tech/generate-application" target="_blank" rel="noopener">JHipster</a>
   </div>
@@ -628,7 +704,7 @@ class: text-left
 </table>
 
 <div class="text-sm opacity-60 mt-6">
-  Honorable mentions: <strong>Spring Boot OpenTelemetry</strong> — traces and metrics out of your app with zero code, and <strong>Spring Modulith</strong> — structure for monoliths that want to stay sane
+  Honorable mentions: <strong>Spring Boot OpenTelemetry</strong> — traces and metrics from your app with zero code, and <strong>Spring Modulith</strong> — structure for monoliths that want to stay sane
 </div>
 
 ---
@@ -672,7 +748,7 @@ class: text-left
 <div class="flex items-center gap-5">
   <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">03</div>
   <div>
-    <div class="text-2xl font-bold">Get confused, make questions</div>
+    <div class="text-2xl font-bold">Get confused, ask questions</div>
     <div class="text-sm opacity-60 mt-1">why is the main class empty? what is a bean? where did all the <code>new</code> go?</div>
   </div>
 </div>
@@ -697,11 +773,11 @@ class: text-left
     <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">04</div>
     <div>
       <div class="text-2xl font-bold">Search for learning resources</div>
-      <div class="text-sm opacity-60 mt-1">a codebase to read, a channel to watch, a guideline to follow</div>
+      <div class="text-sm opacity-60 mt-1">codebases to read, channels to watch, guidelines to follow</div>
     </div>
   </div>
   <div class="flex flex-col gap-2 mt-4 ml-18 text-lg">
-    <a href="https://github.com/spring-petclinic/" target="_blank" rel="noopener">the Spring Petclinic community</a>
+    <a href="https://github.com/spring-petclinic/" target="_blank" rel="noopener">the Spring PetClinic sample application</a>
     <a href="https://www.youtube.com/@amigoscode" target="_blank" rel="noopener">Amigoscode on YouTube</a>
     <a href="https://springboot.pollito.tech/" target="_blank" rel="noopener">springboot.pollito.tech — my opinionated guideline (me, cough cough)</a>
   </div>
@@ -711,7 +787,7 @@ class: text-left
   <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">05</div>
   <div>
     <div class="text-2xl font-bold">Be surrounded by talent <span class="font-normal opacity-60 text-lg">(optional but recommended)</span></div>
-    <div class="text-sm opacity-60 mt-1">code review from people better than you is the fastest teacher there is</div>
+    <div class="text-sm opacity-60 mt-1">Code reviews from people more experienced than you are some of the fastest teachers you'll ever have</div>
   </div>
 </div>
 
@@ -803,7 +879,7 @@ class: text-center
 <v-click>
 
 <div class="mt-14 max-w-3xl mx-auto">
-  <div class="text-2xl leading-relaxed opacity-90">"Life is way too short to be coding in Java man"</div>
+  <div class="text-2xl leading-relaxed opacity-90">"Life is way too short to be coding in Java, man"</div>
   <div class="text-sm opacity-50 mt-3">— Fireship, <em>Java for the Haters in 100 Seconds</em>, as a punchline about its verbosity</div>
 </div>
 
@@ -812,8 +888,8 @@ class: text-center
 <v-click>
 
 <div class="mt-16 max-w-3xl mx-auto">
-  <div class="text-3xl font-bold leading-relaxed"><span class="accent">Indeed</span>, life is way too short to be coding in Java man</div>
-  <div class="text-sm opacity-50 mt-3">— me, Pollito, wishing life was longer so I can keep writing code the way I like the most</div>
+  <div class="text-3xl font-bold leading-relaxed"><span class="accent">Indeed</span>, life is way too short to be coding in Java, man</div>
+  <div class="text-sm opacity-50 mt-3">— me, Pollito, wishing life was longer so I could keep writing code the way I like best</div>
 </div>
 
 </v-click>
