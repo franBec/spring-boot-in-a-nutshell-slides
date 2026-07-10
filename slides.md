@@ -346,7 +346,45 @@ class: text-left
 
 # Spring was still a bit **mid** though
 
-<img src="./images/spring-limitations.jpg" class="h-80 object-contain rounded" alt="Spring limitations"/>
+<div class="flex flex-col gap-6 mt-10 max-w-2xl">
+
+<v-clicks>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">01</div>
+  <div>
+    <div class="text-2xl font-bold">XML hell</div>
+    <div class="text-sm opacity-60">hundreds of lines of configuration before a single line of business code</div>
+  </div>
+</div>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">02</div>
+  <div>
+    <div class="text-2xl font-bold">Boilerplate code</div>
+    <div class="text-sm opacity-60">the same wiring, written again and again in every project</div>
+  </div>
+</div>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">03</div>
+  <div>
+    <div class="text-2xl font-bold">Slow project setup</div>
+    <div class="text-sm opacity-60">days of plumbing before "hello world"</div>
+  </div>
+</div>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">04</div>
+  <div>
+    <div class="text-2xl font-bold">Steep learning curve</div>
+    <div class="text-sm opacity-60">you learn the framework before you get to the business problem</div>
+  </div>
+</div>
+
+</v-clicks>
+
+</div>
 
 ---
 layout: default
@@ -372,41 +410,45 @@ layout: default
 class: text-left
 ---
 
-# How to do Spring vs **Spring Boot**
+# **Spring Boot** fixes all four
 
-<div class="grid grid-cols-2 gap-6 mt-3">
+<div class="flex flex-col gap-6 mt-10 max-w-3xl">
 
-<div>
-<div class="text-2xl font-bold mb-3">Spring</div>
+<v-clicks>
 
-<div class="text-sm leading-relaxed">
-
-- Create a Maven/Gradle project
-- Configure `pom.xml` / `build.gradle` with Spring Framework deps (manually choose versions)
-- Create `web.xml` wiring `DispatcherServlet`
-- Create `applicationContext.xml` (bean definitions, datasource, transaction manager, view resolver)
-- Create `dispatcher-servlet.xml` for web layer beans
-- Configure Tomcat/Jetty plugin or install external app server
-- Set up datasource properties externally
-- Either deploy WAR or configure embedded server running
-- Write business logic
-
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">01</div>
+  <div>
+    <div class="text-xl"><span class="line-through opacity-50">XML hell</span> → <span class="font-bold text-[#00F86C]">convention over configuration</span></div>
+    <div class="text-sm opacity-60">annotations and sensible defaults — zero XML to write</div>
+  </div>
 </div>
 
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">02</div>
+  <div>
+    <div class="text-xl"><span class="line-through opacity-50">Boilerplate code</span> → <span class="font-bold text-[#00F86C]">starters & auto-configuration</span></div>
+    <div class="text-sm opacity-60">one dependency pulls in the whole stack — Boot wires the beans from what's on your classpath</div>
+  </div>
 </div>
 
-<div>
-<div class="text-2xl font-bold mb-3 accent">Spring Boot</div>
-
-<div class="text-sm leading-relaxed">
-
-- Go to [start.spring.io](https://start.spring.io), select dependencies, download project
-- Open project in IDE
-- Write business logic
-
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">03</div>
+  <div>
+    <div class="text-xl"><span class="line-through opacity-50">Slow project setup</span> → <span class="font-bold text-[#00F86C]">start.spring.io + embedded server</span></div>
+    <div class="text-sm opacity-60">generate a project in minutes — Tomcat ships inside the jar, nothing to install</div>
+  </div>
 </div>
 
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">04</div>
+  <div>
+    <div class="text-xl"><span class="line-through opacity-50">Steep learning curve</span> → <span class="font-bold text-[#00F86C]">opinionated defaults</span></div>
+    <div class="text-sm opacity-60">write business logic on day one — learn the machinery only when you actually need it</div>
+  </div>
 </div>
+
+</v-clicks>
 
 </div>
 
