@@ -55,3 +55,32 @@
 .accent {
   color: var(--devsu-accent);
 }
+
+/* Branded comparison table (used in the alternatives slide) */
+.brand-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.brand-table th {
+  color: var(--devsu-accent);
+  text-align: left;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.5rem 0.75rem;
+  border-bottom: 1px solid rgba(254, 254, 254, 0.25);
+}
+
+.brand-table td {
+  padding: 0.55rem 0.75rem;
+  border-bottom: 1px solid rgba(254, 254, 254, 0.1);
+  font-size: 0.9rem;
+  vertical-align: middle;
+}
+
+.brand-table td:first-child img {
+  height: 2.75rem;
+  max-width: 8rem;
+  object-fit: contain;
+}

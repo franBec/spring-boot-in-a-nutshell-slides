@@ -16,6 +16,8 @@ title: Spring Boot in a Nutshell
 mdc: true
 ---
 
+<img src="/images/spring-boot-logo.svg" class="h-28 mx-auto mb-6" alt="Spring Boot"/>
+
 # **Spring Boot** in a Nutshell
 
 **Franco Exequiel Becvort** · Developer at Devsu
@@ -32,7 +34,7 @@ class: text-left
   <div class="text-2xl space-y-4">
     <div>Does a little bit of everything at the AI Innovation hub</div>
     <div>Aura farming certifications</div>
-    <div>I use NixOS btw ❄️</div>
+    <div>On my personal PC, I use NixOS btw ❄️</div>
   </div>
 </div>
 
@@ -44,13 +46,10 @@ class: text-left
 # Meet **Álvaro**
 
 <div class="flex items-center gap-8">
-  <div class="h-60 w-60 rounded-full bg-gray-700 flex-shrink-0 flex items-center justify-center">
-    <span class="text-gray-400 text-lg">Photo</span>
-  </div>
+  <img src="./images/alvaro.png" class="h-60 w-60 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Álvaro"/>
   <div class="text-2xl space-y-4">
-    <div>Placeholder description line one</div>
-    <div>Placeholder description line two</div>
-    <div>Placeholder description line three</div>
+    <div>Devsu Chief Technology Officer</div>
+    <div>Has a Java tattoo</div>
   </div>
 </div>
 
@@ -256,10 +255,10 @@ class: text-left
 # **Java** in the web browser
 
 <div class="flex justify-center mt-3">
-  <img src="./images/netscape2-1756512391.png" class="h-90 object-contain" alt="Netscape"/>
+  <img src="./images/netscape2-1756512391.png" class="h-70 object-contain" alt="Netscape"/>
 </div>
 
-<div class="mt-4 space-y-2 opacity-80">
+<div class="mt-3 space-y-1 opacity-80">
   <p>In 1995, <strong>Netscape</strong> licensed Java and shipped it in Navigator 2.0, the major web browser at the time.</p>
   <p>Eventually, Internet Explorer would too — but with a crippled version that would lead to lawsuits.</p>
 </div>
@@ -329,12 +328,14 @@ class: text-center
 # The **Spring** framework
 
 <div class="flex justify-center my-2">
-  <img src="./images/8-80775_spring-logo-png-transparent-spring-java-1754062031.jpg" class="h-80 object-contain" alt="Spring logo"/>
+  <img src="./images/spring-logo.svg" class="h-80 object-contain" alt="Spring logo"/>
 </div>
 
 <div class="mt-3">
 
 The framework serving your code
+
+<div class="text-sm opacity-60 mt-1">Open-sourced in 2003 · 1.0 released in 2004</div>
 
 </div>
 
@@ -444,15 +445,6 @@ class: text-center
 # **Event driven architecture**
 
 <img src="/images/Event-Driven-Architecture-3613889582.png" class="mx-auto max-h-100" />
-
----
-layout: default
-class: text-center
----
-
-# **Legacy integrations**
-
-<img src="/images/integrating_legacy_systems-02-3145769725.png" class="mx-auto max-h-100" />
 
 ---
 layout: default
@@ -736,321 +728,53 @@ layout: default
 class: text-left
 ---
 
-# **Play** Framework
-
-<div class="grid grid-cols-2 gap-6 mt-3 items-center">
-
-<div>
-  <img src="/images/play_full_color-2712375769.png" class="mx-auto" style="max-height: 55vh;" alt="Play Framework" />
-</div>
-
-<div class="text-xl leading-relaxed">
-
-- Handles many users at once without breaking a sweat
-- Each request is cheap. Doesn't hog server resources
-- Edit your code, refresh the browser, it just works
-- Made for Scala: concise, expressive style
-- No hidden magic: you can trace what your code does
-- Scale it sideways: just spin up more copies
-
-</div>
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-<div class="text-sm leading-relaxed">
-
-````scala
-// Model
-case class Film(id: Long, title: String, year: Int)
-
-// Repository
-class FilmRepo @Inject()(db: Database) {
-  def findById(id: Long): Future[Option[Film]] =
-    db.withConnection { implicit c =>
-      SQL"SELECT * FROM films WHERE id = $id".as(parser[Film].singleOpt)
-    }
-}
-
-// Service
-class FilmService @Inject()(repo: FilmRepo) {
-  def getFilm(id: Long): Future[Film] =
-    repo.findById(id).map(_.getOrElse(throw new NotFoundException))
-}
-
-// Controller
-class FilmController @Inject()(svc: FilmService, cc: ControllerComponents)
-  extends AbstractController(cc) {
-  def getFilm(id: Long) = Action.async {
-    svc.getFilm(id).map(f => Ok(Json.toJson(f)))
-  }
-}
-````
-
-Everything returns `Future`. Non-blocking by default. No `@Async` needed.
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-# **Ktor**
-
-<div class="grid grid-cols-2 gap-6 mt-3 items-center">
-
-<div>
-  <img src="/images/ktor.png" class="mx-auto" style="max-height: 55vh;" alt="Ktor" />
-</div>
-
-<div class="text-xl leading-relaxed">
-
-- Feels natural if you already write Kotlin
-- Ships tiny. Your app stays lean and starts fast
-- Handles thousands of tasks without thousands of threads
-- Pick and choose features: no bloat you don't use
-- Self-contained: runs without installing a web server
-
-</div>
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-<div class="text-sm leading-relaxed">
-
-````kotlin
-// Model
-data class Film(val id: Long, val title: String, val year: Int)
-// Repository
-class FilmRepo {
-  suspend fun findById(id: Long): Film? =
-    dbQuery("SELECT * FROM films WHERE id = ?", id).singleOrNull()
-}
-// Service
-class FilmService(private val repo: FilmRepo) {
-  suspend fun getFilm(id: Long): Film =
-    repo.findById(id) ?: throw NotFoundException()
-}
-// Route (no separate controller — everything wired in main)
-fun Application.module() {
-  val repo = FilmRepo()
-  val svc = FilmService(repo)
-  routing {
-    get("/films/{id}") {
-      val film = svc.getFilm(call.parameters["id"]!!.toLong())
-      call.respond(film)
-    }
-  }
-}
-````
-
-No annotations, no DI magic. Just `suspend` functions and you wiring things yourself.
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-# **Micronaut**
-
-<div class="grid grid-cols-2 gap-6 mt-3 items-center">
-
-<div>
-  <img src="/images/micronaut.png" class="mx-auto" style="max-height: 70vh;" alt="Micronaut" />
-</div>
-
-<div class="text-xl leading-relaxed">
-
-- Catches wiring mistakes when you compile, not at runtime
-- Starts in milliseconds, perfect for short-lived tasks
-- Uses very little RAM, cheaper to run at scale
-- Ready for the cloud out of the box
-- Write blocking or non-blocking code, your choice
-- Deploy as a standalone function, no server needed
-
-</div>
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-<div class="text-sm leading-relaxed">
-
-````java
-// Model
-@Introspected public record Film(Long id, String title, Integer year) {}
-
-// Repository
-@JdbcRepository(dialect = Dialect.POSTGRES)
-public interface FilmRepo extends CrudRepository<Film, Long> {}
-
-// Service
-@Singleton
-public class FilmService {
-  private final FilmRepo repo;
-  public FilmService(FilmRepo repo) { this.repo = repo; }
-  public Film getFilm(Long id) { return repo.findById(id).orElseThrow(); }
-}
-
-// Controller
-@Controller("/films")
-public class FilmController {
-  private final FilmService svc;
-  public FilmController(FilmService svc) { this.svc = svc; }
-  @Get("/{id}") public Film get(Long id) { return svc.getFilm(id); }
-}
-````
-
-Looks like Spring Boot, but DI happens at compile time. Zero reflection at runtime.
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-# **Quarkus**
-
-<div class="grid grid-cols-2 gap-6 mt-3 items-center">
-
-<div>
-  <img src="/images/quarkus.jpg" class="mx-auto" style="max-height: 55vh;" alt="Quarkus" />
-</div>
-
-<div class="text-xl leading-relaxed">
-
-- Designed to run inside Docker and Kubernetes from day one
-- Change code, see results instantly. No full rebuild
-- Use traditional or reactive style, same framework
-- Boots almost instantly, ideal for auto-scaling
-- Deep Kubernetes integration for cloud deployments
-
-</div>
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-<div class="text-sm leading-relaxed">
-
-````java
-// Model (Panache active record — no separate repository needed)
-@Entity public class Film extends PanacheEntity { public String title; public Integer year; }
-
-// Service
-@ApplicationScoped
-public class FilmService {
-  public Film getFilm(Long id) { return Film.findById(id); }
-}
-
-// Controller
-@Path("/films")
-public class FilmResource {
-  @Inject FilmService svc;
-  @GET @Path("/{id}") public Film get(@PathParam("id") Long id) { return svc.getFilm(id); }
-}
-````
-
-Panache active record makes the repository layer disappear entirely.
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-# Eclipse **Vert.x**
-
-<div class="grid grid-cols-2 gap-6 mt-3 items-center">
-
-<div>
-  <img src="/images/eclipse-vertx.png" class="mx-auto" style="max-height: 55vh;" alt="Eclipse Vert.x" />
-</div>
-
-<div class="text-xl leading-relaxed">
-
-- Write in your favorite language: Java, Kotlin, JS, and more
-- Never sits idle. Everything runs as events
-- Tiny core library: the whole thing fits on a floppy disk
-- What you see is what runs. No hidden generated code
-- Built-in message bus for communication between services
-
-</div>
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-<div class="text-sm leading-relaxed">
-
-````java
-// Model
-public record Film(Long id, String title, Integer year) {}
-
-// Repository
-public class FilmRepo {
-  private final PgPool pool;
-  public FilmRepo(PgPool pool) { this.pool = pool; }
-  public Future<Film> findById(Long id) {
-    return pool.preparedQuery("SELECT * FROM films WHERE id = $1")
-      .execute(Tuple.of(id)).map(rs -> rowToFilm(rs.iterator().next()));
-  }
-}
-
-// Service
-public class FilmService {
-  private final FilmRepo repo;
-  public FilmService(FilmRepo repo) { this.repo = repo; }
-  public Future<Film> getFilm(Long id) { return repo.findById(id); }
-}
-````
-
-</div>
-
----
-layout: default
-class: text-left
----
-
-<div class="text-sm leading-relaxed">
-
-````java
-// Verticle (controller + wiring — all explicit)
-public class MainVerticle extends AbstractVerticle {
-  public void start() {
-    var repo = new FilmRepo(PgPool.pool(vertx, pgConfig()));
-    var svc = new FilmService(repo);
-    vertx.createHttpServer().requestHandler(req -> {
-      Long id = Long.parseLong(req.path().split("/")[2]);
-      svc.getFilm(id).onSuccess(f -> req.response().end(Json.encode(f)))
-                     .onFailure(t -> req.response().setStatusCode(404).end());
-    }).listen(8080);
-  }
-}
-````
-
-You `new` every object yourself. No annotations, no proxies. Just explicit wiring.
-
-</div>
+# Spring Boot-like **alternatives**
+
+<table class="brand-table mt-6">
+  <thead>
+    <tr>
+      <th></th>
+      <th>Language</th>
+      <th>Server engine</th>
+      <th>Selling point</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td><img src="/images/spring-boot-logo.svg" alt="Spring Boot"/></td>
+      <td>Java, Kotlin, Groovy</td>
+      <td>Apache Tomcat (Netty if reactive)</td>
+      <td>The industry default — batteries included, huge ecosystem, and AI knows it <em>very</em> well</td>
+    </tr>
+    <tr>
+      <td><img src="/images/play-logo.svg" alt="Play Framework"/></td>
+      <td>Scala first, Java too</td>
+      <td>Pekko HTTP (formerly Akka HTTP)</td>
+      <td>Reactive and non-blocking by default — handles heavy concurrent traffic on cheap resources</td>
+    </tr>
+    <tr>
+      <td><img src="/images/ktor-logo.svg" alt="Ktor"/></td>
+      <td>Kotlin</td>
+      <td>Netty, or CIO (pure-Kotlin coroutine engine)</td>
+      <td>Featherweight — coroutines handle thousands of tasks without thousands of threads</td>
+    </tr>
+    <tr>
+      <td><img src="/images/micronaut.png" alt="Micronaut"/></td>
+      <td>Java, Kotlin, Groovy</td>
+      <td>Netty</td>
+      <td>Compile-time DI — wiring mistakes fail the build, apps start in milliseconds</td>
+    </tr>
+    <tr>
+      <td><img src="/images/quarkus-logo.svg" alt="Quarkus"/></td>
+      <td>Java, Kotlin, Scala</td>
+      <td>Vert.x (on Netty)</td>
+      <td>Kubernetes-native — near-instant boot, ideal for auto-scaling containers</td>
+    </tr>
+    <tr>
+      <td><img src="/images/vertx-logo.svg" alt="Eclipse Vert.x"/></td>
+      <td>Java, Kotlin, JS &amp; more</td>
+      <td>It <em>is</em> the server (Netty)</td>
+      <td>Event-driven toolkit, no magic — you wire everything yourself</td>
+    </tr>
+  </tbody>
+</table>
