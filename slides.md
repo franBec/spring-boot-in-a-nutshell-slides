@@ -738,10 +738,11 @@ class: text-left
 <table class="brand-table">
   <thead>
     <tr>
-      <th></th>
+      <th>Framework</th>
       <th>Language</th>
       <th>Server engine</th>
       <th>Selling point</th>
+      <th>Used by</th>
     </tr>
   </thead>
   <tbody>
@@ -750,42 +751,42 @@ class: text-left
       <td>Java, Kotlin, Groovy</td>
       <td>Apache Tomcat (Netty if reactive)</td>
       <td>The industry default — batteries included, huge ecosystem, and AI knows it <em>very</em> well</td>
+      <td>Netflix, and basically every bank</td>
     </tr>
     <tr>
       <td><img src="/images/play-logo.svg" alt="Play Framework"/></td>
       <td>Scala first, Java too</td>
       <td>Pekko HTTP (formerly Akka HTTP)</td>
       <td>Reactive and non-blocking by default — handles heavy concurrent traffic on cheap resources</td>
+      <td>LinkedIn, Coursera</td>
     </tr>
     <tr>
       <td><img src="/images/ktor-logo.svg" alt="Ktor"/></td>
       <td>Kotlin</td>
       <td>Netty, or CIO (pure-Kotlin coroutine engine)</td>
       <td>Featherweight — coroutines handle thousands of tasks without thousands of threads</td>
+      <td>JetBrains (they built it)</td>
     </tr>
     <tr>
       <td><img src="/images/grails-logo.svg" alt="Grails"/></td>
       <td>Groovy</td>
       <td>Tomcat (it's Spring Boot underneath)</td>
       <td>Rails-style rapid development — convention over configuration cranked to the max, GORM for data</td>
+      <td>Sky, Netflix's old cloud tools</td>
     </tr>
     <tr>
       <td><img src="/images/micronaut.png" alt="Micronaut"/></td>
       <td>Java, Kotlin, Groovy</td>
       <td>Netty</td>
       <td>Compile-time DI — wiring mistakes fail the build, apps start in milliseconds</td>
+      <td>Oracle Cloud</td>
     </tr>
     <tr>
       <td><img src="/images/quarkus-logo.svg" alt="Quarkus"/></td>
       <td>Java, Kotlin, Scala</td>
       <td>Vert.x (on Netty)</td>
       <td>Kubernetes-native — near-instant boot, ideal for auto-scaling containers</td>
-    </tr>
-    <tr>
-      <td><img src="/images/vertx-logo.svg" alt="Eclipse Vert.x"/></td>
-      <td>Java, Kotlin, JS &amp; more</td>
-      <td>It <em>is</em> the server (Netty)</td>
-      <td>Event-driven toolkit, no magic — you wire everything yourself</td>
+      <td>Red Hat, Lufthansa Technik</td>
     </tr>
   </tbody>
 </table>
