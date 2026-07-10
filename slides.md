@@ -459,43 +459,37 @@ class: text-center
 
 # What Spring Boot is **good at**
 
-<img src="/images/hey-thats-pretty-good.gif" class="mx-auto max-h-80" />
+<div class="text-xl opacity-70">
+  Long-running server workloads — the JVM warms up, and the mature ecosystem does the heavy lifting
+</div>
 
----
-layout: default
-class: text-center
----
+<div class="flex flex-col gap-7 mt-8 max-w-2xl mx-auto text-left">
 
-# **REST APIs**
+<v-clicks>
 
-<img src="/images/rest-architecture.png" class="mx-auto max-h-100" />
+<div>
+  <div class="text-3xl font-bold"><span class="text-[#00F86C]">✓</span> REST APIs</div>
+  <div class="text-sm opacity-60 mt-1">controllers, validation, JSON — the bread and butter, out of the box</div>
+</div>
 
----
-layout: default
-class: text-center
----
+<div>
+  <div class="text-3xl font-bold"><span class="text-[#00F86C]">✓</span> Data processing</div>
+  <div class="text-sm opacity-60 mt-1">real-time or batch — Spring Batch and schedulers included</div>
+</div>
 
-# **Data processing**
+<div>
+  <div class="text-3xl font-bold"><span class="text-[#00F86C]">✓</span> Event driven architecture</div>
+  <div class="text-sm opacity-60 mt-1">Kafka, RabbitMQ and friends are first-class citizens</div>
+</div>
 
-<img src="/images/real-time-vs-batch-processing-2040981542.webp" class="mx-auto max-h-100" />
+<div>
+  <div class="text-3xl font-bold"><span class="text-[#00F86C]">✓</span> Microservices and monolithic apps</div>
+  <div class="text-sm opacity-60 mt-1">the same framework scales from a single jar to a whole fleet</div>
+</div>
 
----
-layout: default
-class: text-center
----
+</v-clicks>
 
-# **Event driven architecture**
-
-<img src="/images/Event-Driven-Architecture-3613889582.png" class="mx-auto max-h-100" />
-
----
-layout: default
-class: text-center
----
-
-# **Microservices and monolithic apps**
-
-<img src="/images/microservices-and-monolithic-architectures-3603248048.jpg" class="mx-auto max-h-100" />
+</div>
 
 ---
 layout: default
@@ -504,52 +498,37 @@ class: text-center
 
 # Where Spring Boot is **NOT** the correct choice
 
-<img src="/images/not-because-you-can-meme.jpg" class="mx-auto max-h-80" />
+<div class="text-xl opacity-70">
+  Small, short-lived, or non-Java workloads — the framework's weight never gets a chance to pay for itself
+</div>
 
----
-layout: default
-class: text-center
----
+<div class="flex flex-col gap-6 mt-8 max-w-2xl mx-auto text-left">
 
-# **Embedded and IoT systems**
+<v-clicks>
 
-<img src="/images/IoT-diagram-v1.2-828x1024-3261060741.png" class="mx-auto max-h-100" />
+<div>
+  <div class="text-3xl font-bold"><span class="opacity-50">✗</span> Embedded and IoT systems</div>
+  <div class="text-sm opacity-60 mt-1">the JVM is too heavy where memory is measured in megabytes</div>
+</div>
 
----
-layout: default
-class: text-center
----
+<div>
+  <div class="text-3xl font-bold"><span class="opacity-50">✗</span> Cold start sensitive serverless</div>
+  <div class="text-sm opacity-60 mt-1">seconds of JVM startup when a function should answer in milliseconds</div>
+</div>
 
-# **Cold start sensitive serverless**
+<div>
+  <div class="text-3xl font-bold"><span class="opacity-50">✗</span> Static sites and cron scripts</div>
+  <div class="text-sm opacity-60 mt-1">you don't need a bean container for three HTML pages or a 20-line job</div>
+</div>
 
-<img src="/images/cold-start-warm-start-3677628872.png" class="mx-auto max-h-100" />
+<div>
+  <div class="text-3xl font-bold"><span class="opacity-50">✗</span> Non-JVM teams and ecosystems</div>
+  <div class="text-sm opacity-60 mt-1">fighting your team's expertise costs more than any framework saves</div>
+</div>
 
----
-layout: default
-class: text-center
----
+</v-clicks>
 
-# **Trivial static sites**
-
-<img src="/images/1758125060-1757916495-how-a-static-website-works-135162948.webp" class="mx-auto max-h-100" />
-
----
-layout: default
-class: text-center
----
-
-# **Cron scripts**
-
-<img src="/images/Configure-Cron-Jobs-on-Linux-Easily-774462527.jpg" class="mx-auto max-h-100" />
-
----
-layout: default
-class: text-center
----
-
-# **Non-JVM teams and ecosystems**
-
-<img src="/images/nodejs-ecosystem.jpg" class="mx-auto max-h-100" />
+</div>
 
 ---
 layout: default
