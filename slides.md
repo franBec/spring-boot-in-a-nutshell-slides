@@ -20,7 +20,7 @@ mdc: true
 
 # **Spring Boot** in a Nutshell
 
-**Franco Exequiel Becvort** · Developer at Devsu
+**Franco Exequiel Becvort** (aka Pollito &lt;🐤/&gt;) · Developer at Devsu
 
 ---
 layout: default
@@ -790,3 +790,36 @@ class: text-left
     </tr>
   </tbody>
 </table>
+
+---
+layout: default
+class: text-center
+---
+
+# In **conclusion**
+
+<v-click>
+
+<div class="mt-14 max-w-3xl mx-auto">
+  <div class="text-2xl leading-relaxed opacity-90">"Life is way too short to be coding in Java man"</div>
+  <div class="text-sm opacity-50 mt-3">— Fireship, <em>Java for the Haters in 100 Seconds</em>, as a punchline about its verbosity</div>
+</div>
+
+</v-click>
+
+<v-click>
+
+<div class="mt-16 max-w-3xl mx-auto">
+  <div class="text-3xl font-bold leading-relaxed"><span class="accent">Indeed</span>, life is way too short to be coding in Java man</div>
+  <div class="text-sm opacity-50 mt-3">— me, Pollito, wishing life was longer so I can keep writing code the way I like the most</div>
+</div>
+
+</v-click>
+
+<v-click>
+
+<div class="mt-16 text-2xl">
+  Thanks for your attention <span class="font-mono accent">&lt;🐤/&gt;</span>
+</div>
+
+</v-click>
