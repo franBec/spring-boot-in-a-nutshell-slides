@@ -43,22 +43,6 @@ layout: default
 class: text-left
 ---
 
-# Meet **Álvaro**
-
-<div class="flex items-center gap-8">
-  <img src="./images/alvaro.png" class="h-60 w-60 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Álvaro"/>
-  <div class="text-2xl space-y-4">
-    <div>Devsu Chief Technology Officer</div>
-    <div>Has a Java tattoo</div>
-    <div>Also uses Linux for dev</div>
-  </div>
-</div>
-
----
-layout: default
-class: text-left
----
-
 <div class="grid grid-cols-2 gap-6 mt-3">
 
 <div>
@@ -141,7 +125,7 @@ class: text-center
 <v-click>
 
 <div class="text-2xl mt-12 leading-relaxed">
-  Is (one of) the right ways to build enterprise Java applications
+  It's (one of) the right ways to build enterprise Java applications
   <div class="text-sm opacity-50 mt-2">source: me, Pollito</div>
 </div>
 
@@ -312,6 +296,97 @@ clicks: 1
   <img src="./images/you could make a religion out of this meme.png" class="h-80 object-contain" alt="you could make a religion out of this meme"/>
 </div>
 
+</div>
+
+---
+layout: default
+class: text-center
+---
+
+<div class="text-xl h-full flex flex-col justify-center items-center gap-8">
+  <span>A very brief history of the <span class="font-bold text-[#00F86C]">Java</span> ecosystem...</span>
+  <img v-click src="./images/alvaro.jpg" class="h-40 w-40 rounded-full object-cover border-2 border-[#00F86C]/40 flex-shrink-0" alt="Alvaro Lopez"/>
+</div>
+
+---
+layout: default
+class: text-center
+---
+
+<div class="flex justify-center my-4">
+  <img src="./images/evolution.png" class="h-110 object-contain rounded" alt="Evolution"/>
+</div>
+
+---
+layout: default
+class: text-left
+---
+
+# From Application Servers to Cloud-Native Applications
+
+<div class="text-xl opacity-80 mb-4 text-center">
+  <span class="font-bold text-[#00F86C]">Write once, run everywhere.</span>  
+</div>
+
+<table class="brand-table mt-6">
+  <thead>
+    <tr>
+      <th>Era</th>
+      <th>Industry Trend</th>
+      <th>Dominant Technologies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>2000-2005</td>
+      <td>Enterprise Application Servers</td>
+      <td>Servlets, JSP, EJB, Struts, JSF, Spring</td>
+    </tr>
+    <tr>
+      <td>2005-2010</td>
+      <td>Lightweight Frameworks</td>
+      <td>Spring MVC, Hibernate, Struts 2, Tapestry, Wicket, JBoss Seam</td>
+    </tr>
+    <tr>
+      <td>2010-2015</td>
+      <td>Developer Productivity</td>
+      <td>Play, Grails, Dropwizard, Vaadin</td>
+    </tr>
+    <tr>
+      <td>2015-2020</td>
+      <td>Microservices</td>
+      <td>Spring Boot, Vert.x, Micronaut, Javalin</td>
+    </tr>
+    <tr>
+      <td>2020-Today</td>
+      <td>Cloud-Native & Serverless</td>
+      <td>Spring Boot, Quarkus, Micronaut, Vert.x</td>
+    </tr>
+  </tbody>
+</table>
+
+---
+layout: default
+class: text-center
+---
+
+<div class="flex justify-center my-4">
+  <img src="./images/war_vs_jar.png" class="h-110 object-contain rounded" alt="Application Server vs Embedded Web Server"/>
+</div>
+
+---
+layout: default
+class: text-center
+---
+
+# Cloud ready
+
+<div class="text-xl opacity-80 mb-4">
+  Applications include their own runtime and are deployed as self-contained units.
+</div>
+
+<div class="flex justify-center my-4">
+  <img src="./images/cloud_ready.png" class="h-90 object-contain rounded" alt="Cloud ready"/>
 </div>
 
 ---
