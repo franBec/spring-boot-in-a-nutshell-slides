@@ -651,100 +651,80 @@ class: text-center
 
 ---
 layout: default
-class: text-center
+class: text-left
 ---
 
-# Don't try to understand **everything**
+# but Pollito, Spring Boot looks **infinite**, where do I start?
 
-<div class="flex justify-center my-4">
-  <img src="./images/spring boot modules.png" class="h-96 object-contain" alt="Spring Boot modules"/>
+<div class="flex flex-col gap-8 mt-12 max-w-2xl mx-auto">
+
+<v-clicks>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">01</div>
+  <div>
+    <div class="text-2xl font-bold">Don't try to understand everything</div>
+    <div class="text-sm opacity-60 mt-1">the ecosystem is huge — nobody holds all of it in their head, not even the maintainers</div>
+  </div>
+</div>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">02</div>
+  <div>
+    <div class="text-2xl font-bold">Start small</div>
+    <div class="text-sm opacity-60 mt-1">one GET endpoint, three layers: controller → service → repository</div>
+  </div>
+</div>
+
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">03</div>
+  <div>
+    <div class="text-2xl font-bold">Get confused, make questions</div>
+    <div class="text-sm opacity-60 mt-1">why is the main class empty? what is a bean? where did all the <code>new</code> go?</div>
+  </div>
+</div>
+
+</v-clicks>
+
 </div>
 
 ---
 layout: default
-class: text-center
+class: text-left
 ---
 
-# Start **small**
+# but Pollito, Spring Boot looks **infinite**, where do I start?
 
-<div class="flex justify-center my-4">
-  <img src="./images/understanding-a-simple-spring-boot-app-sequence-diagram.png" class="h-96 object-contain" alt="Sequence diagram"/>
+<div class="flex flex-col gap-10 mt-14 max-w-2xl mx-auto">
+
+<v-clicks>
+
+<div>
+  <div class="flex items-center gap-5">
+    <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">04</div>
+    <div>
+      <div class="text-2xl font-bold">Search for learning resources</div>
+      <div class="text-sm opacity-60 mt-1">a codebase to read, a channel to watch, a guideline to follow</div>
+    </div>
+  </div>
+  <div class="flex flex-col gap-2 mt-4 ml-18 text-lg">
+    <a href="https://github.com/spring-petclinic/" target="_blank" rel="noopener">the Spring Petclinic community</a>
+    <a href="https://www.youtube.com/@amigoscode" target="_blank" rel="noopener">Amigoscode on YouTube</a>
+    <a href="https://springboot.pollito.tech/" target="_blank" rel="noopener">springboot.pollito.tech — my opinionated guideline (me, cough cough)</a>
+  </div>
 </div>
 
----
-layout: default
-class: text-center
----
-
-# Get confused, make **questions**
-
-Why the main class is empty? What is a "NoSuchBeanException"? What is a bean? Why so many annotations? Why everything is an interface or an implementation or a record? Why I dont see any new SomeObject()? I was taught in Java everything is an object...
-
-<div class="flex justify-center my-4">
-  <img src="./images/what-if-humans-could-use-100-percent-of-their-brain-meme.jpg" class="h-90 object-contain" alt="Meme"/>
+<div class="flex items-center gap-5">
+  <div class="w-13 h-13 rounded border-2 border-[#00F86C]/60 text-[#00F86C] flex items-center justify-center text-xl font-bold flex-shrink-0">05</div>
+  <div>
+    <div class="text-2xl font-bold">Be surrounded by talent <span class="font-normal opacity-60 text-lg">(optional but recommended)</span></div>
+    <div class="text-sm opacity-60 mt-1">code review from people better than you is the fastest teacher there is</div>
+  </div>
 </div>
 
----
-layout: default
-class: text-center
----
+</v-clicks>
 
-# Search for **learning resources**
-
-<div class="flex justify-center my-4">
-  <img src="./images/gem-alert-gem-3645702694.gif" class="h-110 object-contain" alt="gem alert"/>
 </div>
-
----
-layout: default
-class: text-center
----
-
-# The **Spring Petclinic** community
-
-https://github.com/spring-petclinic/
-
-<div class="flex justify-center my-4">
-  <img src="./images/spring-petclinic.png" class="h-100 object-contain" alt="Spring Petclinic"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# This guy **youtube channel**
-
-https://www.youtube.com/@amigoscode
-
-<div class="flex justify-center my-4">
-  <img src="./images/amigoscode.png" class="h-100 object-contain" alt="Amigoscode"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# (me, cough cough) I also have an **opinionated guideline** about Spring Boot basics
-
-https://springboot.pollito.tech/
-
-<div class="flex justify-center my-4">
-  <img src="./images/screencapture-springboot-pollito-tech-2026-06-22-23_17_43.png" class="h-90 object-contain" alt="Spring Boot pollito tech"/>
-</div>
-
----
-layout: default
-class: text-center
----
-
-# (Optional but recommended) Be surrounded by **talent**
-
-<div class="flex justify-center my-4">
-  <img src="./images/leo-messi-luis-suarez-andres-iniesta-and-neymar-jr-celebration-during-the-match-between-fc-1834031270.jpg" class="h-90 object-contain" alt="Messi Suarez Iniesta Neymar celebration"/>
-</div>
-Jorge, Anderson, Javier, wherever you are, I miss you bros, wish you well :)
 
 ---
 layout: default
